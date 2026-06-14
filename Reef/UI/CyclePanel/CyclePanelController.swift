@@ -122,6 +122,11 @@ final class CyclePanelController: NSObject {
         state.cycleNext()
     }
 
+    // Called when user presses Ctrl+Shift+[number] while panel is visible
+    func cyclePrevious() {
+        state.cyclePrevious()
+    }
+
     // The switcher commits its selection once the activate modifiers are no
     // longer all held. Returns false when no activate modifiers are configured,
     // so a stray flagsChanged event can't dismiss the panel immediately.
